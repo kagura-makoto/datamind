@@ -19,18 +19,6 @@
 3. 运行根目录的 `run.py`，工作目录设为项目根目录。
 4. 打开终端输出中的本地网址。前端无需 npm 或构建步骤。
 
-### 在另一台电脑安装
-
-需要 Python 3.12 或更高版本：
-
-```powershell
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe run.py
-```
-
-macOS/Linux 使用 `.venv/bin/python`。`requirements-lock.txt` 记录本次验证的完整依赖版本。
-
 ## 使用
 
 1. 注册邮箱与密码，或者登录已有账户。注册自动登录；邮箱作为账户标识，当前版本不发送验证邮件，也不提供忘记密码流程。
